@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Vinod Joshi
 
-<!--
-**joshivinod475-sudo/joshivinod475-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Email Marketing & Automation Specialist transitioning into Full Stack Development
 
-Here are some ideas to get you started:
+## 💻 What I’m Learning
+- MERN Stack (MongoDB, Express, React, Node)
+- JavaScript (Core + Advanced)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projects
+- 🚀 Lead Manager App  
+  👉 https://github.com/joshivinod475-sudo/Lead-Manager
+
+## ⚙️ Skills
+- Email Marketing & Deliverability
+- Lead Generation & Automation (Apollo, Clay, Make, etc.)
+- JavaScript, HTML, CSS
+
+## 📫 Connect with me
+- LinkedIn: (add your link here)
+
+---
